@@ -10,9 +10,9 @@ My Stellaris collection of mods, mostly compatible with each other. Curated with
 
 Grab the latest zip from [Releases](https://github.com/Dukko/mergerofmods/releases/latest).
 
-That's **Freshest Corona (F)** right now: Stellaris 4.6, 87 mods, the load order, a `collection.json` with every Workshop ID, and the patch files.
+That's **Hugest Corona** right now: Stellaris 4.6.2, 96 mods, the load order, a `collection.json` with every Workshop ID, and the patch files.
 
-The matching Steam collection is [Drukhal's Freshest Corona](https://steamcommunity.com/sharedfiles/filedetails/?id=3845268990).
+The matching Steam collection is [Drukhal's Hugest Corona](https://steamcommunity.com/sharedfiles/filedetails/?id=3845268990).
 
 ## How to actually use it
 
