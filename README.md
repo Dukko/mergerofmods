@@ -10,9 +10,9 @@ My Stellaris collection of mods, mostly compatible with each other. Curated with
 
 Grab the latest zip from [Releases](https://github.com/Dukko/mergerofmods/releases/latest).
 
-That's **Magnanimous Corona** right now: Stellaris 4.6.2, 165 mods, the load order, a `collection.json` with every Workshop ID, and the patch files.
+That's **Magnanimous-est Corona** right now: Stellaris 4.6.2, 167 mods, the load order, a `collection.json` with every Workshop ID, and the patch files.
 
-The matching Steam collection is [Drukhal's Magnanimous Corona](https://steamcommunity.com/sharedfiles/filedetails/?id=3845268990).
+The matching Steam collection is [Drukhal's Magnanimous-est Corona](https://steamcommunity.com/sharedfiles/filedetails/?id=3845268990).
 
 ## How to actually use it
 
